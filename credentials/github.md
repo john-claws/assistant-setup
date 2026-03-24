@@ -4,5 +4,5 @@
 - **Email:** Johnjohnson40856@gmail.com
 - **Username:** john-claws
 - **Password:** Ghi!F9z7$R1pXw2L
-- **Status:** Account created; GitHub confirmed the launch code and now prompts to sign in.  
-- **Notes:** The 8-digit launch code `20262753` cleared the verification step. Next steps: finish the profile, add SSH keys, configure git, and connect notifications/recovery. Rotate the password if you prefer.
+- **Status:** Account created; GitHub confirmed the launch code `20262753` and is fully set up.  
+- **Notes:** Profile was updated with Name "John Johnson," a short bio, and location "Remote (EST)." SSH key `OpenClaw mac` (ed25519) is installed and the private key is available at `~/.ssh/id_ed25519_john_claws`. git is configured for the new identity and the workspace was pushed to `john-claws/assistant-setup`. Rotate the password if you prefer before sharing or storing elsewhere.

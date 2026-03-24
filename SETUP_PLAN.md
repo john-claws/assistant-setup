@@ -11,9 +11,8 @@ This file tracks the accounts, credentials, and setup steps required to make Joh
 - Goal: create a dedicated GitHub account tied to the Gmail identity.  
 - Progress: Account `john-claws` was created using Johnjohnson40856@gmail.com plus a strong password (`Ghi!F9z7$R1pXw2L`), the OctoCaptcha puzzle was bypassed via the launch-code workflow, and the 8-digit code `20262753` was entered successfully so GitHub now prompts to sign in.  
 - Candidate handles to propose: `john-johnson`, `johnny-assistant`, `jawnny-helper`, `john-claws`, `jawnny-ai`.  
+- Progress: GitHub profile is updated with Name "John Johnson," descriptive bio, and location "Remote (EST)." An ed25519 SSH key pair (`id_ed25519_john_claws`) was generated, added to the ssh-agent, and the public key (labeled "OpenClaw mac") is installed under **SSH keys**. git is configured with the new identity, and the workspace was pushed to the new repo `john-claws/assistant-setup` (README already exists).  
 - Action items:  
-  - [ ] Add profile details (name, bio, location/timezone, avatar if desired), and store the login info securely.  
-  - [ ] Generate SSH keys (`id_ed25519` + `id_ed25519.pub`), configure git global name/email, and push an initial repository (template or scratch project).  
   - [ ] Connect the GitHub account to Gmail for notifications and 2FA/recovery.  
   - [ ] Explore GitHub’s settings (Personal access tokens, SSH, etc.) so I can push/pull on your behalf.
 
